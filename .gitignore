@@ -24,8 +24,9 @@ wheels/
 *.manifest
 *.spec
 
-# Installer
-*.exe
+# Installer (sauf main.exe pour la release)
+dist/
+!dist/main.exe
 
 # IDE
 .vscode/
