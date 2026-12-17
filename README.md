@@ -31,7 +31,7 @@ Application Windows pour importer, renommer et organiser automatiquement vos pho
 
 Aucune installation de logiciel n'est requise :
 
-1. Téléchargez le fichier `main.exe` depuis les [releases](https://github.com/votre-username/import-photo-organizer/releases)
+1. Téléchargez le fichier `main.exe` depuis les [releases](https://github.com/nicocha75/import-photo-organizer/releases)
 2. Copiez-le sur votre machine cible
 3. Double-cliquez pour lancer l'application
 
@@ -84,7 +84,7 @@ Ce projet est sous licence MIT - voir le fichier [LICENSE](LICENSE) pour les dé
 
 ## 👤 Auteur
 
-Développé par votre nom
+Développé par nicocha75
 
 ## 🙏 Contributions
 
